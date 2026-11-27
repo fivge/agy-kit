@@ -1,0 +1,8 @@
+[package]
+name = "agy-title"
+version = "0.1.0"
+edition = "2024"
+description = "Fast zero-dependency custom terminal title renderer for Google Antigravity CLI (agy)"
+
+[dependencies]
+agy-common = { path = "../../crates/agy-common" }

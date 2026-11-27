@@ -1,8 +1,9 @@
 [workspace]
 resolver = "3"
 members = [
+    "crates/agy-common",
     "tools/statusline",
-    # "tools/title", # Reserved for future agy-title binary
+    "tools/title",
 ]
 
 [profile.release]

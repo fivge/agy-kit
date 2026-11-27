@@ -5,3 +5,4 @@ edition = "2024"
 description = "Fast zero-dependency custom statusLine renderer for Google Antigravity CLI (agy)"
 
 [dependencies]
+agy-common = { path = "../../crates/agy-common" }

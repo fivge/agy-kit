@@ -3,5 +3,19 @@
 version = 4
 
 [[package]]
+name = "agy-common"
+version = "0.1.0"
+
+[[package]]
 name = "agy-statusline"
 version = "0.1.0"
+dependencies = [
+ "agy-common",
+]
+
+[[package]]
+name = "agy-title"
+version = "0.1.0"
+dependencies = [
+ "agy-common",
+]
